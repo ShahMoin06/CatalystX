@@ -27,8 +27,8 @@ const GLOBAL_CSS = `
 const G = "#22c55e";
 const GLOW = "rgba(34,197,94,0.4)";
 const BORDER = "rgba(34,197,94,0.18)";
-const API_BASE = (import.meta.env.VITE_API_BASE_URL || "").replace(/\/$/, "");
-const buildApiUrl = (path) => `${API_BASE || (import.meta.env.DEV ? "http://localhost:4000" : "")}${path}`;
+const API_BASE = (process.env.NEXT_PUBLIC_VITE_API_BASE_URL || "").replace(/\/$/, "");
+const buildApiUrl = (path) => `${API_BASE}${path}`;
 const AUTH_TOKEN_KEY = "catalystx_token";
 
 const TEAM = [
